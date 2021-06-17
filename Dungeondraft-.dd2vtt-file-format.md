@@ -21,8 +21,7 @@ Format 0.2 appears to correspond to v1.0.1.3.  0.3 seems to be 1.0.2.1
 			"y": 0
 		}
 ```
-Currently unused.
-
+This becomes non-0,0 if the image has been cropped during export.  All other coordinates will have to be adjusted by these values later when converting to FGU's format.
 ```JSON
 		"map_size": {
 			"x": 10,
