@@ -12,6 +12,9 @@ Note that the image has been truncated in the interests of keeping this wiki pag
 ```JSON
 {
 	"format": 0.2,
+```
+Format 0.2 appears to correspond to v1.0.1.3.  0.3 seems to be 1.0.2.1
+```JSON
 	"resolution": {
 		"map_origin": {
 			"x": 0,
@@ -47,6 +50,20 @@ The number of pixels in each grid unit.  This will be used to convert every coor
 	],
 ```
 This is a sequence of points representing a wall.  Each line_of_sight element gets converted into an `occluder` element, with the translated coordinates put into the `points` element.
+```JSON
+        "objects_line_of_sight": [
+                [
+                        {
+                                "x": 5.982422,
+                                "y": 8.607422
+                        },
+                        {
+                                "x": 5.935547,
+                                "y": 8.630859
+                        },
+                ],
+```
+This is a sequence of points representing an object which blocks line of sight..  Each objects_line_of_sight element gets converted into an `occluder` element, with the translated coordinates put into the `points` element.  Essentially the same as a wall.
 ```JSON
 	"portals": [
 		{
