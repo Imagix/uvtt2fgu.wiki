@@ -58,7 +58,7 @@ This occluder represents a window.
       <on/>
     </light>
 ```
-Each occluder has an id, which is just an incrementing number.  This is a light at the described position, with the specified color.  The range element is measured in grid elements, and not pixels.  So the range of this light is bright light up to 5 squares from the origin, with a falloff of 25% (1 - 0.75), then dim light out to 10 squares, with a falloff of 50% (1 - 0.5).
+Each light has an id, which is just an incrementing number.  This is a light at the described position, with the specified color.  The range element is measured in grid elements, and not pixels.  So the range of this light is bright light up to 5 squares from the origin, with a falloff of 25% (1 - 0.75), then dim light out to 10 squares, with a falloff of 50% (1 - 0.5).
 ```XML
   </lights>
 </root>
