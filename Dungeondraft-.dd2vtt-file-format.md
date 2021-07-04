@@ -85,7 +85,7 @@ This is a sequence of points representing an object which blocks line of sight..
 			"freestanding": false
 		},
 ```
-This is a door.  The `position` isn't used, but the `bounds` are used as a line representing the door.  This line gets expanded into a rectangle.  `closed` being true gets translated into a door in the xml document.
+This is a door.  The `position` isn't used, but the `bounds` are used as a line representing the door.  This line gets expanded into a rectangle.  `closed` being true gets translated into a door in the xml document.  Rotation is measured in radians.
 ```JSON
 		{
 			"position": {
