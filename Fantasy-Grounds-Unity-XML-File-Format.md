@@ -25,11 +25,11 @@ Defines how many pixels wide the grid will be.  Copied from the `pixels_per_grid
       <points>0,1024,0,896.0</points>
     </occluder>
 ```
-Each occluder has an id, which is just an incrementing number.  The points element is an array of pairs of x,y coordinates (so, some multiple of 4 numbers) to draw the line-of-sight line.  This describes drawing a line from point A to point B, point B to point C, point C to point D, etc.
+Each occluder has an id, which is just an incrementing number.  The points element is an array of pairs of x,y coordinates (so, some multiple of 2 numbers) to draw the line-of-sight line.  This describes drawing a line from point A to point B, to point C, to point D, etc.  Note that these coordinates may be a floating point number, but only to 1 decimal point (ie: 56.5).
 ```XML
     <occluder>
       <id>4</id>
-      <points>-31.99999999999829,895.9999895425633,-31.99999999999829,639.9999895425633,31.99999999999829,640.0000104574367,31.99999999999829,896.0000104574367</points>
+      <points>-32,896,-32,640,32,640,32,896</points>
       <toggleable/>
       <closed/>
       <single_sided/>
@@ -40,7 +40,7 @@ This occluder represents a door.
 ```XML
     <occluder>
       <id>5</id>
-      <points>-31.99999999999829,-670.5001064574367,-31.99999999999829,-865.4999144574365,31.99999999999829,-865.4998935425631,31.99999999999829,-670.5000855425633</points>
+      <points>-32,-670,-32,-865,32,-865,32,-670</points>
       <toggleable/>
       <closed/>
       <allow_vision/>
@@ -52,7 +52,7 @@ This occluder represents a window.
 ```XML
     <light>
       <id>0</id>
-      <position>401.9998720000001,-768</position>
+      <position>402,-768</position>
       <color>#ffeccd8b</color>
       <range>5,0.75,10,0.5</range>
       <on/>
